@@ -1,0 +1,50 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo y fuente */
+body {
+  min-height: 100vh;
+  background-color: hsl(212, 45%, 89%);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Contenedor centrado */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  width: 280px;
+  padding: 16px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Imagen QR */
+.qr-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+/* Título */
+.title {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: hsl(218, 44%, 22%);
+}
+
+/* Texto */
+.description {
+  font-size: 14px;
+  color: hsl(220, 15%, 55%);
+}
